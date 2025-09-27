@@ -1,0 +1,270 @@
+*{
+    margin: 0%;
+    padding: 0%;
+}
+
+.container1{
+    position: absolute;
+    height: 50px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.social{
+    position: absolute;
+    top: 11%;
+    left: 90%;
+}
+.ay{
+    position: absolute;
+    font-size: 30px;
+    font-family:Forte ;
+    left: 47%;
+    top: 9px;
+}
+
+.container2{
+    position: absolute;
+    top: 8%;
+    height: 95%;
+    width: 100%;
+}
+
+.text1{
+    position: absolute;
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 22px;
+    top: 25%;
+    left: 30px;
+}
+
+
+.text2{
+    position: absolute;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bolder;
+    font-size: 35px;
+    top: 32%;
+    left: 40px;
+}
+
+.btn{
+    position: absolute;
+    color: black;
+    font-size: 20px;
+    background: white;
+    border-radius: 20px;
+    cursor: pointer;
+    top: 70%;
+    left: 60px;
+    width: 12%;
+    height: 7%;
+    border: 0px;
+    transition: 0.4s;
+    box-shadow: 0 0 10px  rgba(82, 118, 235, 0.788), 0 0 20px  rgba(82, 118, 235, 0.788);
+}
+
+.btn:hover{
+    box-shadow:0 0 2px  rgba(82, 118, 235, 0.788), 0 0 40px  rgba(82, 118, 235, 0.788) ;
+    background-color:  rgba(82, 118, 235, 0.788);
+}
+
+
+.container3{
+    position: absolute;
+    height: 32%;
+    width: 23%;
+    top: 100%;
+    left: 25%;
+    cursor: pointer;
+}
+
+.container3:hover{
+    box-shadow:0 0 2px  rgba(82, 118, 235, 0.788), 0 0 40px  rgba(82, 118, 235, 0.788) ;
+    transition: 2s;
+}
+
+
+.container4{
+    position: absolute;
+    height: 32%;
+    width: 23%;
+    top: 100%;
+    left: 50%;
+    cursor: pointer;
+}
+
+.container4:hover{
+    box-shadow:0 0 2px  rgba(82, 118, 235, 0.788), 0 0 40px  rgba(82, 118, 235, 0.788) ;
+    transition: 2s;
+}
+
+.container5{
+    position: absolute;
+    height: 30%;
+    width: 23%;
+    top: 140%;
+    left: 38%;
+    font-size: larger;
+}
+
+.container6{
+    position: absolute;
+    height: 32%;
+    width: 15%;
+    top: 170%;
+    left: 12%;
+    cursor: pointer;
+}
+.container6:hover{
+    box-shadow:0 0 50px  rgba(82, 118, 235, 0.788), 0 0 40px  rgba(82, 118, 235, 0.788) ;
+    transition: 0.3s;
+}
+.container7{
+    position: absolute;
+    height: 32%;
+    width: 15%;
+    top: 170%;
+    left: 33%;
+    cursor: pointer;
+}
+.container7:hover{
+    box-shadow:0 0 50px  rgba(82, 118, 235, 0.788), 0 0 40px  rgba(82, 118, 235, 0.788) ;
+    transition: 0.3s;
+}
+.container8{
+    position: absolute;
+    height: 32%;
+    width: 15%;
+    top: 170%;
+    left: 54%;
+    cursor: pointer;
+}
+.container8:hover{
+    box-shadow:0 0 50px  rgba(82, 118, 235, 0.788), 0 0 40px  rgba(82, 118, 235, 0.788) ;
+    transition: 0.3s;
+}
+.container9{
+    position: absolute;
+    height: 32%;
+    width: 15%;
+    top: 170%;
+    left: 75%;
+    cursor: pointer;
+}
+.container9:hover{
+    box-shadow:0 0 50px  rgba(82, 118, 235, 0.788), 0 0 40px  rgba(82, 118, 235, 0.788) ;
+    transition: 0.3s;
+}
+
+.container10{
+    position: absolute;
+    height: 70%;
+    width: 100%;
+    top: 200%;
+    background: rgba(0, 0, 0, 0.055);
+}
+
+.tx{
+    position: absolute;
+    color: black;
+    font-weight: bolder;
+    font-size: 30px;
+    font-family: Forte ;
+    left: 19%;
+    top: 20%;
+}
+
+.txt{
+    position: absolute;
+    color: black;
+    font-weight: bolder;
+    font-size: 30px;
+    font-family: Forte ;
+    left: 36%;
+    top: 27%;
+}
+
+.bt{
+    position: absolute;
+    color: black;
+    font-size: 20px;
+    background: white;
+    border-radius: 20px;
+    cursor: pointer;
+    top: 240%;
+    left: 45%;
+    width: 12%;
+    height: 7%;
+    border: 0px;
+    transition: 0.4s;
+    box-shadow: 0 0 10px  rgba(82, 118, 235, 0.788), 0 0 20px  rgba(82, 118, 235, 0.788);
+}
+
+.bt:hover{
+    box-shadow:0 0 2px  rgba(82, 118, 235, 0.788), 0 0 40px  rgba(82, 118, 235, 0.788) ;
+    background-color:  rgba(82, 118, 235, 0.788);
+}
+
+
+.container11{
+    position: absolute;
+    height: 50%;
+    width: 55%;
+    top: 260%;
+    left:23%;
+    cursor: pointer;
+}
+
+
+.rent{
+    position: absolute;
+    color: white;
+    font-weight: bolder;
+    font-size: 27px;
+    font-family: 'Times New Roman', Times, serif ;
+    left: 40px;
+    top: 40%;
+}
+
+.contact{
+    position: absolute;
+    color: black;
+    font-size: 20px;
+    background: white;
+    border-radius: 20px;
+    cursor: pointer;
+    top: 70%;
+    left: 43%;
+    width: 14%;
+    height: 15%;
+    border: 0px;
+    transition: 0.4s;
+    box-shadow: 0 0 10px  rgba(82, 118, 235, 0.788), 0 0 20px  rgba(82, 118, 235, 0.788);
+}
+
+.contact:hover{
+    box-shadow:0 0 2px  rgba(82, 118, 235, 0.788), 0 0 40px  rgba(82, 118, 235, 0.788) ;
+    background-color:  rgba(82, 118, 235, 0.788);
+}
+
+.end{
+    position: absolute;
+    top: 310%;
+    left: 5px;
+    color: black;
+}
+
+
+
+
+
+
+
+
+
+
+
+
